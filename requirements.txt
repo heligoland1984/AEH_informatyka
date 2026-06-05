@@ -1,6 +1,4 @@
-libraries to install beforehand:
-
--scipy,
--wfdb,
--numpy,
--pandas.
+pandas
+numpy
+matplotlib
+requests
